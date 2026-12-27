@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sai Mahathi Dasari | Engineer and artist portfolio</title>
+<meta property="og:title" content="Sai Mahathi Dasari | Engineer and artist portfolio">
+<meta property="og:description" content="Technology you can read at a glance: a hands-free cooking app, a wildlife warning light for drivers, a crack detector, and art.">
+<meta name="claude:search" content="Personal portfolio website with a 3D candy machine. Scrolling tumbles the candies and turns the handle; one candy at a time rolls out and opens About me, Projects, Art and Contact. Mulberry first page, then light pages, with a lilac machine and soft pink, sage and lilac candies. Also called a gumball machine portfolio or scroll-driven portfolio.">
+<meta name="description" content="Portfolio of Sai Mahathi Dasari, an engineer and artist who designs technology you can read at a glance.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%235f3d56'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23c5b1e0'/%3E%3Cpath d='M9 11c5 4 9 4 14 0' stroke='%23f4eef1' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/hedvig.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<canvas id="machine" data-name="Small Wonders" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="name" href="#main">Mahathi</a>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#work">Projects</a>
+    <a href="#art">Art</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- 1. FIRST CANDY: ABOUT ME. The candy machine itself is in candy.js. -->
+<section class="drop" data-label="About me" data-colour="--candy-about">
+  <div class="stage">
+    <div class="say">
+      <div class="who">
+        <h1>Sai Mahathi Dasari</h1>
+        <p class="role">Engineer and artist</p>
+      </div>
+      <p class="lede">I design technology you can read at a glance.</p>
+      <button class="button turn" type="button">Turn the handle</button>
+    </div>
+    <div class="open about" style="--fill: var(--page-about)">
+  <img loading="lazy" src="images/portrait-845.webp" srcset="images/portrait-560.webp 560w, images/portrait-845.webp 845w" sizes="(max-width: 520px) 70vw, 42vw" width="845" height="1110" alt="Sai Mahathi smiling, in a red cardigan with white earphones">
+  <div class="me">
+    <h2>About me</h2>
+    <p>I’m an engineer and an artist. I’ve loved drawing and painting since I was a child, and I still make art: pen and ink, oil pastel, Procreate, and a Starry Night in wool I dyed myself.</p>
+    <p>I’m now in my final year of electronics engineering. I like building things people can see and feel. Art taught me how people look at things, so I ask what a person will notice first, and what will feel calm or urgent.</p>
+    <p>Right now, I’m looking to do a master’s to deepen my understanding of design principles and user interaction.</p>
+  </div>
+  <dl class="facts">
+    <div><dt>Studying</dt><dd>B.Tech in Electronics and Communication Engineering, Mahindra University, Hyderabad, 2023&nbsp;to&nbsp;2027</dd></div>
+    <div><dt>Internships</dt><dd>Embedded systems at Trios, 2025. PCB design at VLOG Innovations, 2025.</dd></div>
+    <div><dt>Leading</dt><dd>Secretary, IEEE SPCOM at Mahindra University, since January 2026</dd></div>
+    <div><dt>Achievements</dt><dd>A drawing competition, and first place in a district inter-school throwball competition</dd></div>
+    <div><dt>Design tools</dt><dd>Figma, Canva, Procreate</dd></div>
+    <div><dt>AI tools</dt><dd>Claude, Gemini</dd></div>
+    <div><dt>Prototyping</dt><dd>Arduino, ESP32, STM32, EasyEDA, Proteus</dd></div>
+    <div><dt>Away from work</dt><dd>Badminton, throwball, chess and dance. I’ve also made and sold tie-dye clothes.</dd></div>
+  </dl>
+    </div>
+  </div>
+  <span class="landing" id="about"></span>
+</section>
+
+<!-- 2. SECOND CANDY: PROJECTS -->
+<section class="drop" data-label="Projects" data-colour="--candy-projects">
+  <div class="stage">
+    <div class="say">
+      <p class="line">The next candy is my projects.</p>
+      <button class="button turn" type="button">Turn the handle</button>
+    </div>
+    <div class="open sweets" style="--fill: var(--page-projects)">
+      <h2>Projects</h2>
+      <ul class="picks">
+        <li><a href="#chef"><strong>No Cap Chef</strong><span>An app that guides you through any recipe video, hands-free</span></a></li>
+        <li><a href="#baremax"><strong>BareMax</strong><span>A light that warns drivers of animals ahead</span></a></li>
+        <li><a href="#detector"><strong>Optical crack detector</strong><span>A device that reveals hidden cracks in metal</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <span class="landing" id="work"></span>
+</section>
+
+<!-- 3. WORK. Copy a whole <article class="band"> block to add a project. -->
+<section aria-label="Projects in detail">
+  <article class="band" id="chef">
+    <header class="title">
+      <div>
+        <h2>No Cap Chef</h2>
+        <p class="does">Cook from a video without touching your phone</p>
+        <p>Paste a YouTube recipe and the app turns it into short steps, each with its own looping clip and every amount on screen. Wave to move on.</p>
+        <p class="links"><a class="button" href="https://no-cap-chef.vercel.app">Open the app</a></p>
+      </div>
+      <img loading="lazy" src="images/open-chef.webp" width="1100" height="1100" alt="">
+    </header>
+
+    <dl class="facts row">
+      <div><dt>My part</dt><dd>Solo project. Designed, illustrated and tested by me, and coded with AI help.</dd></div>
+      <div><dt>Status</dt><dd>Built, and tested with 4 people</dd></div>
+      <div><dt>Name</dt><dd>“No cap” means “no lie”: the app marks any amount it isn’t sure of.</dd></div>
+    </dl>
+
+    <div class="screens">
+      <figure><img loading="lazy" src="images/chef-home.webp" width="728" height="966" alt="Home screen: Cook any video, no rewinds, with a box for a YouTube link"><figcaption>Paste a YouTube link.</figcaption></figure>
+      <figure><img loading="lazy" src="images/chef-picker.webp" width="652" height="965" alt="Recipe picker screen: This video has 4 recipes, which one are you cooking? A list of four ramen dishes with steps, minutes and start times"><figcaption>Several dishes in one video? Pick yours.</figcaption></figure>
+      <figure><img loading="lazy" src="images/chef-gather.webp" width="648" height="966" alt="Gather your ingredients screen, with a Do this first list above the checklist"><figcaption>Slow prep comes first.</figcaption></figure>
+      <figure><img loading="lazy" src="images/chef-step.webp" width="645" height="966" alt="Step screen with a looping clip, large amounts and a warning about hot water"><figcaption>One step, with big amounts and warnings.</figcaption></figure>
+      <figure><img loading="lazy" src="images/chef-wave.webp" width="742" height="972" alt="Step screen after a wave: a Next step badge shows and the screen edge glows"><figcaption>After a wave, the edge glows.</figcaption></figure>
+    </div>
+
+    <div class="split why">
+      <div>
+        <h3>The problem</h3>
+        <p>Most people I know learn new dishes from videos, and so do I. But a video moves at its own speed. You miss an amount, rewind with oily hands, and the onions burn.</p>
+        <h3>What I found in the videos</h3>
+        <p>I went through two popular recipe videos line by line. In one, 8 amounts were said aloud but missing from the description, and the 30-minute rice soak only came up halfway through cooking. So the app reads the video itself and moves that kind of prep to the start.</p>
+      </div>
+      <div>
+        <h3>I asked 15 people how they cook something new</h3>
+        <dl class="bars">
+          <div style="--n: 13"><dt>13 of 15</dt><dd>use YouTube or Reels to learn new dishes</dd></div>
+          <div style="--n: 15"><dt>15 of 15</dt><dd>go back to the video while cooking</dd></div>
+          <div style="--n: 11"><dt>11 of 15</dt><dd>have missed an amount the video said</dd></div>
+          <div style="--n: 8"><dt>8 of 15</dt><dd>got their phone dirty, or washed their hands to touch it</dd></div>
+        </dl>
+        <p class="small-print">About half were friends and family. 11 of the 15 were under 25.</p>
+      </div>
+    </div>
+
+    <div class="before">
+      <div class="split">
+        <h3>Why I changed my first design</h3>
+        <p>My first version was green. It looked like a health app, which isn’t what this is. I changed it to brown for an earthier, less distracting look, and put my own doodles in the background.</p>
+      </div>
+      <div class="pairs">
+        <figure style="flex-grow: 1.203"><div><img loading="lazy" src="images/chef-first-home.webp" width="560" height="1247" style="flex: 0.449 0 0" alt="First version of the start screen: green and white, with a leaf pattern behind"><img loading="lazy" src="images/chef-home.webp" width="728" height="966" style="flex: 0.754 0 0" alt="Final start screen: brown and cream, with vegetable doodles"></div><figcaption>Adding a video: first, then final</figcaption></figure>
+        <figure style="flex-grow: 1.151"><div><img loading="lazy" src="images/chef-first-gestures.webp" width="560" height="1247" style="flex: 0.449 0 0" alt="First version of the hand gestures screen, in green"><img loading="lazy" src="images/chef-gestures.webp" width="677" height="964" style="flex: 0.702 0 0" alt="Final hand gestures screen: Hands messy? Just wave, with a doodled mushroom"></div><figcaption>Hand gestures: first, then final</figcaption></figure>
+        <figure style="flex-grow: 1.117"><div><img loading="lazy" src="images/chef-first-step.webp" width="560" height="1247" style="flex: 0.449 0 0" alt="First version of a cooking step, in green"><img loading="lazy" src="images/chef-step.webp" width="645" height="966" style="flex: 0.668 0 0" alt="Final cooking step, in brown and cream with yellow amounts"></div><figcaption>Cooking a step: first, then final</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="split why">
+      <div>
+        <h3>Three gestures, no touching</h3>
+        <dl class="facts">
+          <div><dt>Wave</dt><dd>Next step</dd></div>
+          <div><dt>Two fingers</dt><dd>Go back. A different hand shape, so it’s hard to do by accident.</dd></div>
+          <div><dt>Still palm</dt><dd>Pause the clip</dd></div>
+        </dl>
+      </div>
+      <figure class="doodles">
+        <img loading="lazy" src="images/chef-doodles.webp" width="1205" height="200" alt="Pencil drawings of a chilli, a mushroom, a carrot, an onion and a pumpkin, all with faces">
+        <figcaption>My own pencil doodles live in the app. The chilli shows up on spicy warnings, the pumpkin on errors.</figcaption>
+      </figure>
+    </div>
+
+    <div class="tested">
+      <h3>Real use showed what my screens couldn’t</h3>
+      <p>Two people tried it on their own phones, and I watched two more cook with it. Both of those were using the gestures confidently after about 2 steps.</p>
+      <table>
+        <thead><tr><th scope="col">What I saw</th><th scope="col">What I changed</th></tr></thead>
+        <tbody>
+          <tr><td>Testers still touched the phone to scroll a long ingredient list.</td><td>A step holds at most 6 ingredients, so it fits on one screen.</td></tr>
+          <tr><td>The camera stopped after switching apps or locking the phone.</td><td>The camera turns back on by itself, and says so.</td></tr>
+          <tr><td>The timer started before the food was in the pan.</td><td>The timer waits for a tap or a wave.</td></tr>
+        </tbody>
+      </table>
+      <div class="split said">
+        <blockquote>“I can use this instead of YouTube. It’s easier for ingredient tracking, and we don’t lose the video.” <cite>Remote tester</cite></blockquote>
+        <p class="small-print">Two of the 4 testers were friends of friends I didn’t know. I know the other two, so their feedback may be kinder than a stranger’s. Next: Instagram Reels, which a tester asked for, voice commands, and a test with older cooks. Steps are made with Google Gemini and hand tracking with MediaPipe. The cooking clip in the screenshots is by Hands Touch.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="band" id="baremax">
+    <header class="title">
+      <div>
+        <h2>BareMax</h2>
+        <p class="does">A warning at the edge of vision</p>
+        <p>On the highway through the Nagarjunasagar-Srisailam Tiger Reserve, drivers meet animals at night with only seconds to react. BareMax is a strip of light at the base of the windshield. It glows amber 600 m before a known crossing and pulses red at 150 m, so the driver’s eyes can stay on the road.</p>
+        <p class="links"><a class="button" href="https://tarsier-dnqnlv.my.canva.site/">Read the team research</a></p>
+      </div>
+      <img loading="lazy" src="images/open-baremax.webp" width="1100" height="1100" alt="">
+    </header>
+
+    <dl class="facts row">
+      <div><dt>My part</dt><dd>The light strip, its simulation and the study plan</dd></div>
+      <div><dt>Team part</dt><dd>Research and ideas, six students, Design Thinking course</dd></div>
+      <div><dt>Status</dt><dd>Simulated with a virtual ESP32. Not yet tested with drivers.</dd></div>
+    </dl>
+
+    <!-- The research: the main part of this project -->
+    <div class="research">
+      <h3 class="big">Drivers had no warning and almost no time</h3>
+      <div class="split">
+        <div>
+          <h3>Why I started</h3>
+          <p>My interest in design grew when I found a problem I wanted to use it on: roadkill. I kept seeing it, and I realised how common it is to become desensitised to it. Combining art with technology gave me a way to do something about it, and that became BareMax.</p>
+        </div>
+        <div>
+          <h3>What our team did</h3>
+          <p>Six of us read news reports and roadkill studies, spent time at places where accidents happen and spoke to people who had been in them. Then we mapped the causes and turned them into questions to design for.</p>
+        </div>
+      </div>
+
+      <h3 class="told">Three of the accidents people told us about</h3>
+      <ul class="accounts">
+        <li><strong>A cow, at night</strong> The person fractured a hand trying to avoid it.</li>
+        <li><strong>A dog</strong> A broken leg, surgery and nine months to recover.</li>
+        <li><strong>A pig, in fog</strong> It charged into the road and injured a police officer.</li>
+      </ul>
+
+      <div class="split map">
+        <figure>
+          <img loading="lazy" src="images/baremax-mind-map.jpg" width="1000" height="704" alt="Hand-drawn map with 'Animals being hit by vehicles' in the centre and causes branching out, such as low visibility, high speed and no safe crossings">
+          <figcaption>Our team’s map of why animals get hit by vehicles</figcaption>
+        </figure>
+        <div>
+          <h3>What kept coming up</h3>
+          <ul class="found">
+            <li>Dark roads, rain and fog</li>
+            <li>No signs, fences or warnings</li>
+            <li>Animals appearing with no time to brake</li>
+            <li>No phone signal to call for help</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split chose">
+        <p class="question">How might we help drivers on forest roads stay focused and respond safely when an animal crosses?</p>
+        <div>
+          <h3>How we chose the idea</h3>
+          <p>Automatic braking got the most votes in our team. But sudden braking can put the driver and passengers at risk, it needs far more research, and car makers are already working on it. We chose a gentler cue.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive drive. The behaviour is in script.js. -->
+    <div class="drive night" id="drive">
+      <canvas id="scene" role="img" aria-label="Driver's view of a forest road at night, with a strip of light along the base of the windshield"></canvas>
+      <div class="panel">
+        <div>
+          <h3>Drive it yourself</h3>
+          <p>Start driving, then brake as soon as you know an animal is ahead.</p>
+          <fieldset>
+            <legend>Warning</legend>
+            <label><input type="radio" name="mode" value="none"><span>No alert</span></label>
+            <label><input type="radio" name="mode" value="phone"><span>Phone alert</span></label>
+            <label><input type="radio" name="mode" value="light" checked><span>Phone + light strip</span></label>
+          </fieldset>
+          <button class="button" id="go" type="button">Start driving</button>
+          <p class="status" id="status" role="status">Or drag the slider to see each stage.</p>
+          <label class="range-label" for="distance">Distance <output id="reading" for="distance"></output></label>
+          <input id="distance" type="range" min="0" max="900" step="10" value="320">
+          <div class="ticks" aria-hidden="true"><span style="left:16.7%">150 m, red</span><span style="left:66.7%">600 m, amber</span></div>
+        </div>
+        <div class="runs">
+          <h3>Where you braked</h3>
+          <dl id="runs">
+            <div data-mode="none"><dt>No alert</dt><dd><i></i><b>Not driven yet</b></dd></div>
+            <div data-mode="phone"><dt>Phone alert</dt><dd><i></i><b>Not driven yet</b></dd></div>
+            <div data-mode="light"><dt>Phone + light strip</dt><dd><i></i><b>Not driven yet</b></dd></div>
+          </dl>
+          <p class="note">These are your own runs, not research results. I’m planning a study that compares these three conditions with 8 to 10 people. In this demo the approach is sped up, and the last 200 m run at 80 km/h.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="project works">
+      <div>
+        <h3>How the light strip works</h3>
+        <p>The strip sits below the glass, so the driver sees a soft reflection low in their view instead of a bright light or another screen.</p>
+        <p class="links">
+          <a href="https://wokwi.com/projects/480338541121256449">Run the hardware simulation</a>
+          <a href="https://baremax-app.netlify.app/">Open the app prototype</a>
+        </p>
+      </div>
+      <div class="stack">
+        <figure>
+          <img loading="lazy" src="images/baremax-light-path.jpg" width="958" height="558" alt="Hand-drawn side view of a driver, showing light from a strip below the windshield reflecting off the glass to the driver's eye">
+          <figcaption>My sketch of the light path, from strip to glass to eye</figcaption>
+        </figure>
+        <figure>
+          <img loading="lazy" src="images/baremax-system.webp" width="637" height="359" alt="Sketch of the planned system: the BareMax app sends a signal over Bluetooth to an ESP32, which also uses local GPS and lights a strip along the base of the windshield">
+          <figcaption>The full system. Future scope, not built: so far, only the light strip is simulated.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </article>
+
+  <article class="band" id="detector">
+    <header class="title">
+      <div>
+        <h2>Optical crack detector</h2>
+        <p class="does">Making the invisible obvious</p>
+        <p>Small cracks in metal often go unseen until a part fails. This low-cost device shines a laser on the surface, reads the reflected light and tells you the result with a screen, a coloured light and a buzzer: smooth, moderate or deep.</p>
+      </div>
+      <img loading="lazy" src="images/open-detector.webp" width="1100" height="1100" alt="">
+    </header>
+    <div class="project">
+      <div>
+        <dl class="facts">
+          <div><dt>My part</dt><dd>The hardware setup and getting the output</dd></div>
+          <div><dt>Team</dt><dd>Final-year project, four students</dd></div>
+          <div><dt>Status</dt><dd>Built, and bench-tested on copper and steel</dd></div>
+          <div><dt>Limits</dt><dd>Works best in a dark room and needs adjusting for each material</dd></div>
+        </dl>
+      </div>
+      <div class="stack">
+        <figure>
+          <img loading="lazy" src="images/detector-green.jpg" width="896" height="672" alt="The detector running in the dark, with its screen on and its green light glowing">
+          <figcaption>The detector at work. Green means no crack.</figcaption>
+        </figure>
+        <figure class="diagram">
+          <img loading="lazy" src="images/detector-diagram.jpg" width="1530" height="770" alt="Circuit diagram: the laser, buzzer, light sensor and AS358P amplifier connect to an ESP32, which drives green, yellow and red lights and a small screen">
+          <figcaption>The circuit diagram</figcaption>
+        </figure>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- 4. WHAT I BRING -->
+<section class="band" id="fit">
+  <h2>What I bring to design and technology</h2>
+  <p class="next-step">Next, I want to do a master’s in how people and technology work together.</p>
+  <dl class="fit">
+    <div><dt>Starting from people</dt><dd>For No Cap Chef, I asked 15 people how they cook something new. For BareMax, my team spoke to people who drive a tiger reserve highway.</dd></div>
+    <div><dt>Building the hardware</dt><dd>ESP32 and Arduino prototypes, circuit schematics and board layouts, through projects and two internships.</dd></div>
+    <div><dt>Writing the software</dt><dd>C, C++ and Python.</dd></div>
+    <div><dt>Understanding signals</dt><dd>An A in both Signals and Systems and Digital Signal Processing.</dd></div>
+    <div><dt>Guiding the eye</dt><dd>Ink, pastel, wool and digital painting have trained me in contrast, hierarchy and colour.</dd></div>
+    <div class="next"><dt>What I want to learn next</dt><dd>How to run bigger user studies and measure the results, starting with the one I have planned for BareMax.</dd></div>
+  </dl>
+</section>
+
+<!-- 5. THIRD CANDY: ART -->
+<section class="drop" data-label="Art" data-colour="--candy-art">
+  <div class="stage">
+    <div class="say">
+      <p class="line">The next candy is my art.</p>
+      <button class="button turn" type="button">Turn the handle</button>
+    </div>
+    <div class="open art" style="--fill: var(--page-art)">
+      <h2>Art is where I learned to direct attention</h2>
+  <div class="wall">
+    <figure><img loading="lazy" data-full="images/tiger-full.jpg" src="images/tiger.webp" width="541" height="723" alt="Pen and ink drawing of a tiger's face built from patterns"><figcaption><b>Tiger</b> Pen and ink. Tone from line, pattern and dot density.</figcaption></figure>
+    <figure class="wide"><img loading="lazy" src="images/starry-night-wool.webp" width="996" height="723" alt="Van Gogh's Starry Night recreated in coloured wool"><figcaption><b>Starry Night in wool</b> After Van Gogh. Hand-dyed wool on canvas; the texture carries the motion.</figcaption></figure>
+    <figure><img loading="lazy" src="images/sunset.webp" width="542" height="718" alt="Oil pastel of an orange sunset over dark water"><figcaption><b>Sunset</b> Oil pastel. Warm and cool colour, paced to lead the eye.</figcaption></figure>
+    <figure><img loading="lazy" data-full="images/dusk-full.jpg" src="images/dusk.webp" width="1145" height="1143" alt="Digital painting of a small sailing boat under a violet and pale blue evening sky"><figcaption><b>Dusk</b> My Procreate painting</figcaption></figure>
+  </div>
+    </div>
+  </div>
+  <span class="landing" id="art"></span>
+</section>
+
+<!-- 6. FOURTH CANDY: CONTACT -->
+<section class="drop last" data-label="Contact" data-colour="--candy-contact">
+  <div class="stage">
+    <div class="say">
+      <p class="line">The last candy is for you.</p>
+      <button class="button turn" type="button">Turn the handle</button>
+    </div>
+    <div class="open talk" style="--fill: var(--page-contact); --on-fill: var(--on-contact)">
+      <h2>Let’s talk</h2>
+      <p><a class="mail" href="mailto:saimahathi2311@gmail.com">saimahathi2311@gmail.com</a></p>
+      <p>Sai Mahathi Dasari, Andhra Pradesh, India</p>
+    </div>
+  </div>
+  <span class="landing" id="contact"></span>
+</section>
+</main>
+
+<script src="start.js"></script>  <!-- loads the 3D machine once the words are on screen -->
+<script src="script.js"></script>
+<script src="zoom.js"></script>
+</body>
+</html>
